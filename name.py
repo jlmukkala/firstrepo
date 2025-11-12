@@ -1,1 +1,1 @@
-print("Name of my is Jai + Lovley prince")
+print("my son name is Jai + Lovley prince")
